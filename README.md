@@ -4,11 +4,15 @@
 
 ###
 
-<p align="left">I'm Andrea.<br>I attend the computer science courses at University of Naples Federico II.<br>I work as IT manager at Adacta S.R.L in Naples.<br>But above all, I love all kinds of art - especially videogames.</p>
+<h1 align="left">Who am I ❓</h1>
 
 ###
 
-<h1 align="left">Languages</h1>
+<p align="left">Hi, I'm Andrea.<br>I graduated in computer science at University of Naples Federico II.<br>I currently work as IT manager at Adacta S.r.l in Naples.<br>But above all, I love all kinds of art - especially videogames.</p>
+
+###
+
+<h1 align="left">My skills ⚙️</h1>
 
 ###
 
@@ -24,15 +28,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
-</div>
-
-###
-
-<h1 align="left">Databases</h1>
-
-###
-
-<div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
@@ -42,7 +37,7 @@
 
 ###
 
-<h1 align="left">My environment</h1>
+<h1 align="left">My environment 🖥️</h1>
 
 ###
 
